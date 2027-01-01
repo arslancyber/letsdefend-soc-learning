@@ -11,6 +11,7 @@ I am Muhammad Arslan, and I am building my foundation as a SOC analyst. This rep
 | Network Protocols | 100% complete, including the final quiz | December 22, 2026 | [03-network-protocols.md](03-network-protocols.md) |
 | Introduction to Cryptology | Completed, including the final quiz | December 28, 2026 | [04-introduction-to-cryptology.md](04-introduction-to-cryptology.md) |
 | Network Fundamentals | Completed, including the final quiz | — | [05-network-fundamentals.md](05-network-fundamentals.md) |
+| Malware Analysis Fundamentals | Completed, including the final quiz | January 1, 2027 | [06-malware-analysis-fundamentals.md](06-malware-analysis-fundamentals.md) |
 
 ## What I am doing next
 
